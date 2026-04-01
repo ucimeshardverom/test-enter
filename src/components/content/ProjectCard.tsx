@@ -20,9 +20,15 @@ export default function ProjectCard({ project }: { project: Project }) {
     <Link to={`/projekty/${project.id}`}>
       <Card hover className="relative overflow-hidden">
         {isLocked && <ContentLockOverlay />}
-        <div className="mb-3 flex h-32 items-center justify-center rounded-lg bg-gradient-to-br from-amber-100 to-amber-50">
-          <FolderOpen size={36} className="text-amber-400" />
-        </div>
+        {project.coverImageUrl ? (
+          <div className="mb-3 h-32 overflow-hidden rounded-lg bg-gradient-to-br from-amber-100 to-amber-50">
+            <img src={project.coverImageUrl} alt={project.title} className="h-full w-full object-cover" />
+          </div>
+        ) : (
+          <div className="mb-3 flex h-32 items-center justify-center rounded-lg bg-gradient-to-br from-amber-100 to-amber-50">
+            <FolderOpen size={36} className="text-amber-400" />
+          </div>
+        )}
         <h3 className="font-semibold text-text line-clamp-2">{project.title}</h3>
         <p className="mt-1 text-sm text-text-secondary line-clamp-2">{project.description}</p>
         <p className="mt-2 text-xs text-text-muted">{project.authorName}</p>

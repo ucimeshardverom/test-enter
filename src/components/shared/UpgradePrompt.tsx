@@ -25,7 +25,7 @@ export default function UpgradePrompt({ variant = 'banner' }: UpgradePromptProps
           <div>
             <h3 className="font-semibold text-text">Získajte plný prístup</h3>
             <p className="mt-1 text-sm text-text-secondary">
-              Zaregistrujte svoju školu do programu a odomknite všetky kurzy, granty a súťaže.
+              Zaregistrujte svoju školu do programu ENTER a odomknite všetky micro:bit kurzy, granty na sady a súťaže.
             </p>
           </div>
         </div>

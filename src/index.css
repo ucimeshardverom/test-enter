@@ -1,9 +1,9 @@
 @import "tailwindcss";
 
 @theme {
-  --color-primary: #2563eb;
-  --color-primary-light: #dbeafe;
-  --color-primary-dark: #1d4ed8;
+  --color-primary: #00a651;
+  --color-primary-light: #d1fae5;
+  --color-primary-dark: #008c44;
   --color-secondary: #0f172a;
   --color-accent: #f59e0b;
   --color-accent-light: #fef3c7;
@@ -37,4 +37,9 @@ body {
 
 * {
   box-sizing: border-box;
+}
+
+@keyframes carousel {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(calc(-268px * 5)); }
 }

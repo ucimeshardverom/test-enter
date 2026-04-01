@@ -4,7 +4,7 @@ export const mockBadges: Badge[] = [
   {
     id: 'b1',
     name: 'Prvý webinár',
-    description: 'Zúčastnili ste sa svojho prvého webinára',
+    description: 'Zúčastnili ste sa svojho prvého ENTER webinára',
     iconEmoji: '🎓',
     tier: 'bronze',
     scope: 'teacher',
@@ -13,7 +13,7 @@ export const mockBadges: Badge[] = [
   {
     id: 'b2',
     name: 'Kurz dokončený',
-    description: 'Úspešne ste dokončili online kurz',
+    description: 'Úspešne ste dokončili micro:bit kurz',
     iconEmoji: '📚',
     tier: 'bronze',
     scope: 'teacher',
@@ -22,7 +22,7 @@ export const mockBadges: Badge[] = [
   {
     id: 'b3',
     name: 'Súťažiaci',
-    description: 'Prihlásili ste sa do súťaže so žiakom',
+    description: 'Prihlásili ste žiaka do ENTER súťaže',
     iconEmoji: '🏆',
     tier: 'silver',
     scope: 'teacher',
@@ -31,7 +31,7 @@ export const mockBadges: Badge[] = [
   {
     id: 'b4',
     name: 'Výskumník',
-    description: 'Vyplnili ste výskumný dotazník',
+    description: 'Vyplnili ste výskumný dotazník programu ENTER',
     iconEmoji: '🔬',
     tier: 'bronze',
     scope: 'teacher',
@@ -39,8 +39,8 @@ export const mockBadges: Badge[] = [
   },
   {
     id: 'b5',
-    name: 'Vzdelávaj sa',
-    description: 'Splnili ste quest Vzdelávaj sa — absolvovali ste 3 kurzy',
+    name: 'Micro:bit majster',
+    description: 'Splnili ste quest Vzdelávaj sa — absolvovali ste 3 micro:bit kurzy',
     iconEmoji: '⭐',
     tier: 'gold',
     scope: 'teacher',
@@ -48,8 +48,8 @@ export const mockBadges: Badge[] = [
   },
   {
     id: 'b6',
-    name: 'Súťaž majster',
-    description: 'Splnili ste quest Súťaž — prihlásili ste sa do súťaže',
+    name: '3D CUP účastník',
+    description: 'Splnili ste quest Súťaž — prihlásili ste sa do MICRO:BIT 3D CUP',
     iconEmoji: '🥇',
     tier: 'gold',
     scope: 'teacher',
@@ -58,7 +58,7 @@ export const mockBadges: Badge[] = [
   {
     id: 'b7',
     name: 'Dokumentátor',
-    description: 'Splnili ste quest Dokumentuj — vyplnili ste všetky formuláre',
+    description: 'Splnili ste quest Dokumentuj — vyplnili ste všetky ENTER dotazníky',
     iconEmoji: '📋',
     tier: 'gold',
     scope: 'teacher',
@@ -67,7 +67,7 @@ export const mockBadges: Badge[] = [
   {
     id: 'b8',
     name: 'Projektový tvorca',
-    description: 'Vytvorili ste a zdieľali vlastný projekt',
+    description: 'Vytvorili ste a zdieľali micro:bit projekt na platforme',
     iconEmoji: '🛠️',
     tier: 'silver',
     scope: 'teacher',
@@ -76,8 +76,8 @@ export const mockBadges: Badge[] = [
   // School badges
   {
     id: 'b9',
-    name: 'Aktívna škola',
-    description: 'Aspoň 3 učitelia z vašej školy sa aktívne zapojili do programu',
+    name: 'ENTER škola',
+    description: 'Aspoň 3 učitelia z vašej školy sa aktívne zapojili do programu ENTER',
     iconEmoji: '🏫',
     tier: 'gold',
     scope: 'school',
@@ -86,7 +86,7 @@ export const mockBadges: Badge[] = [
   {
     id: 'b10',
     name: 'Súťažná škola',
-    description: 'Vaša škola sa zapojila do súťaží a zdieľala projekty',
+    description: 'Vaša škola sa zapojila do ENTER súťaží a zdieľala micro:bit projekty',
     iconEmoji: '🏅',
     tier: 'gold',
     scope: 'school',
@@ -95,7 +95,7 @@ export const mockBadges: Badge[] = [
   {
     id: 'b11',
     name: 'Výskumná škola',
-    description: 'Všetci učitelia z vašej školy vyplnili výskumné dotazníky',
+    description: 'Všetci učitelia z vašej školy vyplnili ENTER výskumné dotazníky',
     iconEmoji: '🔍',
     tier: 'silver',
     scope: 'school',

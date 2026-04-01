@@ -30,6 +30,13 @@ export default function AppLayout() {
           <div className="mx-auto max-w-6xl">
             <Outlet />
           </div>
+          {/* Footer */}
+          <footer className="mt-12 border-t border-border pt-4 pb-3">
+            <div className="mx-auto max-w-6xl flex flex-wrap items-center justify-between gap-2 px-2 text-xs text-text-muted">
+              <span>&copy; 2026 Erudo o.z. · Platformu prevádzkuje občianske združenie Erudo · <a href="https://erudo.sk" className="font-medium text-primary hover:underline">Naša Misia</a> · <a href="#" className="font-medium text-primary hover:underline">GDPR</a> · <a href="#" className="font-medium text-primary hover:underline">Podmienky používania</a></span>
+              <img src="https://erudo.sk/media/original_images/erudo-web-logo.png" alt="Erudo" className="h-4" />
+            </div>
+          </footer>
         </main>
       </div>
     </div>

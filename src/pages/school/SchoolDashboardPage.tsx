@@ -18,8 +18,8 @@ const mockSchoolActivity = [
   {
     id: 'a1',
     teacherName: 'Peter Novák',
-    action: 'prihlásil žiaka do súťaže',
-    detail: 'Digitálny projekt roka 2026',
+    action: 'prihlásil žiakov do súťaže',
+    detail: 'ENTER MICRO:BIT 3D CUP 2026',
     icon: Trophy,
     color: 'text-amber-600 bg-amber-50',
     date: '2026-03-28',
@@ -28,7 +28,7 @@ const mockSchoolActivity = [
     id: 'a2',
     teacherName: 'Mária Horváthová',
     action: 'dokončila kurz',
-    detail: 'Digitálna gramotnosť pre učiteľov',
+    detail: 'BBC micro:bit & MakeCode — Pokročilý',
     icon: BookOpen,
     color: 'text-blue-600 bg-blue-50',
     date: '2026-03-25',
@@ -46,7 +46,7 @@ const mockSchoolActivity = [
     id: 'a4',
     teacherName: 'Anna Kráľová',
     action: 'vyplnila dotazník',
-    detail: 'Vstupný dotazník 2025/2026',
+    detail: 'Vstupný dotazník — Program ENTER 2025/2026',
     icon: ClipboardList,
     color: 'text-purple-600 bg-purple-50',
     date: '2026-03-18',
@@ -55,7 +55,7 @@ const mockSchoolActivity = [
     id: 'a5',
     teacherName: 'Mária Horváthová',
     action: 'sa zúčastnila webinára',
-    detail: 'Bezpečnosť na internete — čo učiť žiakov',
+    detail: 'Bezpečný inteligentný domov s micro:bitom',
     icon: BookOpen,
     color: 'text-blue-600 bg-blue-50',
     date: '2026-03-15',
@@ -64,7 +64,7 @@ const mockSchoolActivity = [
     id: 'a6',
     teacherName: 'Lukáš Veselý',
     action: 'dokončil kurz',
-    detail: 'Základy programovania v Scratchi',
+    detail: 'BBC micro:bit & MakeCode — Základný',
     icon: BookOpen,
     color: 'text-blue-600 bg-blue-50',
     date: '2026-03-10',
@@ -72,8 +72,8 @@ const mockSchoolActivity = [
   {
     id: 'a7',
     teacherName: 'Peter Novák',
-    action: 'prihlásil žiaka do súťaže',
-    detail: 'Scratch Challenge',
+    action: 'prihlásil žiakov do súťaže',
+    detail: 'ENTER Programiáda',
     icon: Trophy,
     color: 'text-amber-600 bg-amber-50',
     date: '2026-03-05',
@@ -97,13 +97,13 @@ export default function SchoolDashboardPage() {
   if (isIndependent) {
     return (
       <div>
-        <PageHeader title="Nástenka školy" description="Sledujte postup vašej školy v programe." />
+        <PageHeader title="Nástenka školy" description="Sledujte postup vašej školy v programe ENTER." />
         <UpgradePrompt />
         <Card className="mt-4 text-center py-8">
           <School size={48} className="mx-auto mb-4 text-text-muted" />
           <h2 className="text-lg font-bold text-text mb-2">Zatiaľ nemáte školu</h2>
           <p className="text-sm text-text-secondary max-w-md mx-auto">
-            Zaregistrujte svoju školu a uvidíte tu spoločný postup, aktivity kolegov a školské questy.
+            Zaregistrujte svoju školu do programu ENTER a uvidíte tu spoločný postup, aktivity kolegov a školské questy.
           </p>
         </Card>
       </div>
@@ -118,15 +118,15 @@ export default function SchoolDashboardPage() {
       <PageHeader title="Nástenka školy" />
 
       {/* School header */}
-      <Card className="mb-6 bg-gradient-to-r from-emerald-600 to-emerald-700 !border-none text-white">
+      <Card className="mb-6 bg-gradient-to-r from-[#00a651] to-[#008c44] !border-none text-white">
         <div className="flex flex-col items-center gap-6 sm:flex-row">
           <QuestProgressRing percentage={schoolQuests.overallProgress.percentage} size={100} />
           <div className="flex-1 text-center sm:text-left">
             <h2 className="text-xl font-bold">{school?.name ?? 'Vaša škola'}</h2>
-            <p className="mt-1 text-emerald-100">
+            <p className="mt-1 text-green-100">
               {schoolQuests.overallProgress.completed} z {schoolQuests.overallProgress.total} školských mini-questov splnených
             </p>
-            <div className="mt-2 flex flex-wrap gap-4 text-sm text-emerald-100 justify-center sm:justify-start">
+            <div className="mt-2 flex flex-wrap gap-4 text-sm text-green-100 justify-center sm:justify-start">
               <span className="flex items-center gap-1"><Users size={14} /> {mockTeacherStats.length} učiteľov</span>
               <span className="flex items-center gap-1"><Trophy size={14} /> {schoolQuests.bigQuests.length} questov</span>
             </div>
@@ -154,7 +154,7 @@ export default function SchoolDashboardPage() {
                         <span className="text-sm font-medium text-text">{q.title}</span>
                         <span className="text-xs text-text-muted">{progress.completed}/{progress.total}</span>
                       </div>
-                      <ProgressBar percentage={progress.percentage} size="sm" color="#059669" />
+                      <ProgressBar percentage={progress.percentage} size="sm" color="#00a651" />
                     </div>
                   </div>
                 )

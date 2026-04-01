@@ -17,9 +17,15 @@ export default function WebinarCard({ webinar }: { webinar: Webinar }) {
   return (
     <Link to={`/webinare/${webinar.id}`}>
       <Card hover>
-        <div className="mb-3 flex h-28 items-center justify-center rounded-lg bg-gradient-to-br from-purple-100 to-purple-50">
-          <Video size={36} className="text-purple-400" />
-        </div>
+        {webinar.thumbnailUrl ? (
+          <div className="mb-3 h-28 overflow-hidden rounded-lg bg-gradient-to-br from-purple-100 to-purple-50">
+            <img src={webinar.thumbnailUrl} alt={webinar.title} className="h-full w-full object-cover" />
+          </div>
+        ) : (
+          <div className="mb-3 flex h-28 items-center justify-center rounded-lg bg-gradient-to-br from-purple-100 to-purple-50">
+            <Video size={36} className="text-purple-400" />
+          </div>
+        )}
         <div className="flex items-start justify-between gap-2">
           <h3 className="font-semibold text-text line-clamp-2">{webinar.title}</h3>
           <BadgePill variant={status.variant}>{status.label}</BadgePill>

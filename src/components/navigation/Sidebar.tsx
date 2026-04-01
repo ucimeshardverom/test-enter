@@ -1,7 +1,7 @@
 import { NavLink } from 'react-router'
 import { clsx } from 'clsx'
 import {
-  LayoutDashboard, BookOpen, Trophy, GraduationCap, Video, FolderOpen,
+  LayoutDashboard, BookOpen, Trophy, Video, FolderOpen,
   Medal, FileText, Headphones, Gift, ClipboardList, School, Users, User, X,
 } from 'lucide-react'
 import { useQuests } from '../../hooks/useQuests'
@@ -31,7 +31,7 @@ const navGroups = [
     label: 'Ďalšie',
     items: [
       { to: '/granty', label: 'Granty', icon: Gift },
-      { to: '/vyskum', label: 'Výskum', icon: ClipboardList },
+      { to: '/vyskum', label: 'Prieskumy', icon: ClipboardList },
     ],
   },
   {
@@ -58,10 +58,8 @@ export default function Sidebar({ onClose }: { onClose: () => void }) {
       {/* Header */}
       <div className="flex items-center justify-between border-b border-border px-4 py-4">
         <div className="flex items-center gap-3">
-          <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-primary text-white">
-            <GraduationCap size={20} />
-          </div>
-          <span className="text-lg font-bold text-text">Erudo</span>
+          <img src="https://enter.study/wp-content/themes/enter/public/i/favicon.png?v=1.0" alt="ENTER" className="h-9 w-9 rounded-lg" />
+          <span className="text-lg font-bold text-text">ENTER</span>
         </div>
         <button onClick={onClose} className="rounded-lg p-1 text-text-muted hover:bg-surface-hover lg:hidden">
           <X size={20} />

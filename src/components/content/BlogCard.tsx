@@ -8,9 +8,15 @@ export default function BlogCard({ post }: { post: BlogPost }) {
   return (
     <Link to={`/blog/${post.id}`}>
       <Card hover>
-        <div className="mb-3 flex h-28 items-center justify-center rounded-lg bg-gradient-to-br from-blue-100 to-blue-50">
-          <FileText size={36} className="text-blue-400" />
-        </div>
+        {post.coverImageUrl ? (
+          <div className="mb-3 h-28 overflow-hidden rounded-lg bg-gradient-to-br from-blue-100 to-blue-50">
+            <img src={post.coverImageUrl} alt={post.title} className="h-full w-full object-cover" />
+          </div>
+        ) : (
+          <div className="mb-3 flex h-28 items-center justify-center rounded-lg bg-gradient-to-br from-blue-100 to-blue-50">
+            <FileText size={36} className="text-blue-400" />
+          </div>
+        )}
         <h3 className="font-semibold text-text line-clamp-2">{post.title}</h3>
         <p className="mt-1 text-sm text-text-secondary line-clamp-2">{post.excerpt}</p>
         <div className="mt-3 flex items-center justify-between text-xs text-text-muted">

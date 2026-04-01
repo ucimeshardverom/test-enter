@@ -120,7 +120,7 @@ export default function ProfilePage() {
                     <CheckCircle2 size={20} className="text-success" />
                   </div>
                   <div className="min-w-0 flex-1">
-                    <p className="text-sm font-medium text-text">GDPR súhlas — Informatika pre každého 2025/2026</p>
+                    <p className="text-sm font-medium text-text">GDPR súhlas — Program ENTER 2025/2026</p>
                     <p className="text-xs text-text-muted">GDPR_Kovacova_Jana_2025.pdf · nahraný 15. 9. 2025</p>
                   </div>
                   <button className="text-xs font-medium text-primary hover:underline">Stiahnuť</button>
@@ -132,7 +132,7 @@ export default function ProfilePage() {
                     <FileText size={20} className="text-warning" />
                   </div>
                   <div className="min-w-0 flex-1">
-                    <p className="text-sm font-medium text-text">GDPR súhlas — STEM v praxi 2025/2026</p>
+                    <p className="text-sm font-medium text-text">GDPR súhlas — Program ENTER 2024/2025</p>
                     <p className="text-xs text-text-muted">Ešte nenahraný</p>
                   </div>
                   <label className="cursor-pointer">

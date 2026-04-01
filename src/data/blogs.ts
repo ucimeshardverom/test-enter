@@ -3,103 +3,117 @@ import type { BlogPost } from '../types'
 export const mockBlogs: BlogPost[] = [
   {
     id: 'bl1',
-    title: 'Ako sme zaviedli programovanie na 1. stupni — skúsenosti z praxe',
-    excerpt: 'Učiteľka Zuzana Bieliková opisuje svoj ročný experiment s výučbou programovania pre najmenších žiakov.',
-    content: `# Ako sme zaviedli programovanie na 1. stupni
+    title: 'Lucia Kristofičová: Učiteľ sa z role nositeľa informácie stáva mentorom',
+    excerpt: 'Rozhovor s lektorkou programu ENTER o tom, ako micro:bity menia dynamiku hodín informatiky a rolu učiteľa v triede.',
+    content: `# Učiteľ ako mentor v aktívnom učení sa
 
-Keď som pred rokom dostala možnosť vyskúšať programovanie s prvákmi, bola som skeptická. Dnes som presvedčená, že to bolo jedno z najlepších rozhodnutí.
+Lucia Kristofičová je učiteľka a lektorka programu ENTER. V rozhovore opisuje, ako sa po zavedení micro:bitov zmenila jej rola na hodinách.
 
-## Prvé kroky
+## Od prednášania k mentoringu
 
-Začali sme s neplugovými aktivitami — triedenie, postupnosti, jednoduché algoritmy s kartičkami. Deti to bavilo a ani si neuvedomovali, že sa učia informatiku.
+Keď žiaci pracujú s micro:bitmi, učiteľ sa stáva sprievodcom. Žiaci objavujú riešenia sami a učiteľ im pomáha, keď sa zaseknú.
 
-## Prechod na Scratch Jr
+## Čo funguje v praxi
 
-Po dvoch mesiacoch sme prešli na Scratch Jr na tabletoch. Deti vytvorili jednoduché animácie a boli nadšené z toho, že "počítač robí to, čo mu povedia."
-
-## Čo som sa naučila
-
-1. Menej je viac — krátke aktivity (15 min) fungujú najlepšie
-2. Spolupráca v pároch je efektívnejšia ako individuálna práca
-3. Chyby sú najlepší učiteľ — debugging je prirodzená súčasť procesu`,
-    authorName: 'Mgr. Zuzana Bieliková',
-    coverImageUrl: '',
-    publishedAt: '2025-11-10',
-    tags: ['programovanie', '1. stupeň', 'skúsenosti'],
+1. Projekty v dvojiciach — žiaci sa navzájom učia
+2. Postupné zvyšovanie náročnosti — od LED displeja po senzory
+3. Prepojenie s inými predmetmi — fyzika, matematika, výtvarná`,
+    authorName: 'Erudo',
+    coverImageUrl: 'https://erudo.sk/media/courses/BBC-microbit-zaklady-thumbnail_dv0tgSi.png',
+    publishedAt: '2025-09-04',
+    tags: ['ENTER', 'micro:bit', 'rozhovor'],
     readTimeMinutes: 5,
   },
   {
     id: 'bl2',
-    title: '5 nástrojov pre výučbu informatiky, o ktorých ste možno nepočuli',
-    excerpt: 'Prehľad menej známych, ale veľmi užitočných nástrojov pre učiteľov informatiky.',
-    content: `# 5 nástrojov pre výučbu informatiky
+    title: 'Novinky v Microsoft MakeCode aj v tomto školskom roku',
+    excerpt: 'Prehľad najdôležitejších noviniek v prostredí MakeCode — nové bloky, rozšírenia a vylepšenia pre prácu s micro:bitom.',
+    content: `# Novinky v MakeCode 2025/2026
 
-## 1. Flowgorithm
-Vizuálny nástroj na tvorbu vývojových diagramov, ktoré sa dajú priamo spustiť.
+Microsoft MakeCode sa neustále vyvíja. Tu sú najdôležitejšie novinky pre tento školský rok.
 
-## 2. Tinkercad Circuits
-Online simulátor elektronických obvodov — žiaci nepotrebujú fyzické súčiastky.
+## Nové rozšírenia
 
-## 3. Replit
-Online IDE, kde žiaci programujú priamo v prehliadači bez inštalácie.
+- Data logging — zaznamenávanie dát zo senzorov priamo na micro:bit
+- Bluetooth vylepšenia — jednoduchšie párovanie
+- Nové blokové kategórie pre začiatočníkov
 
-## 4. CS Unplugged
-Aktivity na výučbu informatiky bez počítača — ideálne na začiatok hodiny.
+## Vylepšené simulovanie
 
-## 5. Blockly Games
-Séria hier od Google, ktoré učia programátorské koncepty postupne.`,
-    authorName: 'Ing. Tomáš Kravčík',
-    coverImageUrl: '',
-    publishedAt: '2025-12-05',
-    tags: ['nástroje', 'informatika', 'prehľad'],
+Simulátor v MakeCode teraz podporuje viac senzorov a presnejšie zobrazenie LED displeja.`,
+    authorName: 'Nika Kvassayová',
+    coverImageUrl: 'https://erudo.sk/media/courses/BBC-microbit-zaklady-thumbnail_dv0tgSi.png',
+    publishedAt: '2025-10-08',
+    tags: ['micro:bit', 'MakeCode', 'novinky'],
     readTimeMinutes: 4,
   },
   {
     id: 'bl3',
-    title: 'Prečo by mala každá škola učiť o umelej inteligencii',
-    excerpt: 'AI mení svet práce aj vzdelávanie. Ako pripraviť žiakov na budúcnosť, v ktorej budú s AI spolupracovať?',
-    content: `# Prečo učiť o AI
+    title: 'Využitie BBC micro:bitov na vyučovaní biológie',
+    excerpt: 'Micro:bit nie je len pre hodiny informatiky. Pozrite sa, ako ho využiť na biológii — meranie teploty, svetla a vlhkosti v prírode.',
+    content: `# Micro:bit na biológii
 
-Umelá inteligencia nie je budúcnosť — je to prítomnosť. Naši žiaci budú pracovať s AI nástrojmi každý deň.
+BBC micro:bit je skvelý nástroj aj mimo hodín informatiky. Na biológii ho využijete pri terénnom výskume.
 
-## Čo by mali žiaci vedieť
+## Praktické aktivity
 
-- Ako AI funguje (základné princípy)
-- Čo AI dokáže a čo nie
-- Etické otázky — zaujatosť, súkromie, autorské práva
-- Ako efektívne spolupracovať s AI
+- Meranie teploty v rôznych prostrediach (tieň vs. slnko)
+- Monitorovanie svetelných podmienok pre rastliny
+- Zvuková mapa — meranie hlučnosti v okolí školy
 
-## Ako začať
+## Výhody medzipredmetového prístupu
 
-Nemusíte byť expert na strojové učenie. Začnite jednoduchými aktivitami — napríklad porovnaním výsledkov vyhľadávania a AI chatbota.`,
-    authorName: 'doc. RNDr. Karol Samuelčík, PhD.',
-    coverImageUrl: '',
-    publishedAt: '2026-01-15',
-    tags: ['AI', 'budúcnosť', 'vzdelávanie'],
-    readTimeMinutes: 6,
+Žiaci vidia praktické využitie programovania a zároveň sa učia prírodovedu.`,
+    authorName: 'Erudo',
+    coverImageUrl: 'https://erudo.sk/media/courses/BBC-microbit-zaklady-thumbnail_dv0tgSi.png',
+    publishedAt: '2025-11-02',
+    tags: ['micro:bit', 'biológia', 'medzipredmetové'],
+    readTimeMinutes: 5,
   },
   {
     id: 'bl4',
-    title: 'Gamifikácia — módny trend alebo efektívna metóda?',
-    excerpt: 'Výskum ukazuje, že gamifikácia funguje, ale len ak je dobre navrhnutá. Ako na to?',
-    content: `# Gamifikácia vo vzdelávaní
+    title: 'Prečo a ako používať design thinking v škole',
+    excerpt: 'Design thinking nie je len pre dizajnérov. Metodológia, ktorá učí žiakov empatii, kreativite a riešeniu problémov.',
+    content: `# Design Thinking v škole
 
-## Čo funguje
-- Body a odznaky za konkrétne úspechy
-- Postupné zvyšovanie náročnosti
-- Spolupráca v tímoch
+Design thinking je iteratívny proces riešenia problémov, ktorý sa dá výborne prepojiť s projektovým vyučovaním.
 
-## Čo nefunguje
-- Bodovanie za účasť bez pridanej hodnoty
-- Príliš veľa odznakov (inflačný efekt)
-- Porovnávanie žiakov navzájom
+## 5 fáz design thinkingu
 
-## Záver
-Gamifikácia je nástroj, nie cieľ. Používajte ju cielene a vždy s ohľadom na vzdelávací cieľ.`,
-    authorName: 'Mgr. Andrea Kušnírová',
-    coverImageUrl: '',
-    publishedAt: '2026-02-20',
-    tags: ['gamifikácia', 'metodika', 'výskum'],
+1. **Empatia** — pochopte problém z pohľadu používateľa
+2. **Definícia** — jasne pomenujteprojblém
+3. **Ideácia** — generujte čo najviac nápadov
+4. **Prototypovanie** — vytvorte rýchly model riešenia (tu pomôže micro:bit!)
+5. **Testovanie** — overte riešenie a iterujte
+
+## Prepojenie s ENTER
+
+V programe ENTER žiaci riešia reálne problémy pomocou micro:bitov — design thinking im dá štruktúru.`,
+    authorName: 'Eva Gáliková',
+    coverImageUrl: 'https://erudo.sk/media/courses/BBC-microbit-zaklady-thumbnail_dv0tgSi.png',
+    publishedAt: '2026-01-13',
+    tags: ['design thinking', 'PBL', 'metodika'],
+    readTimeMinutes: 6,
+  },
+  {
+    id: 'bl5',
+    title: 'Micro:bity a dejepis — nezvyčajné prepojenie, ktoré funguje',
+    excerpt: 'Ako sme s micro:bitmi oživili hodiny dejepisu — od morseovky po šifrovanie správ ako v 2. svetovej vojne.',
+    content: `# Micro:bit na hodine dejepisu
+
+Prepojenie technológií s dejepisom znie nezvyčajne, ale funguje výborne.
+
+## Projekt: Morseova abeceda
+
+Žiaci naprogramovali micro:bit na vysielanie a prijímanie Morseovej abecedy — presne ako telegrafisti v minulosti.
+
+## Šifrovanie správ
+
+Pomocou jednoduchého Caesarovho šifrovania žiaci pochopili, ako fungovala vojenská komunikácia.`,
+    authorName: 'Eva Gáliková',
+    coverImageUrl: 'https://erudo.sk/media/courses/BBC-microbit-zaklady-thumbnail_dv0tgSi.png',
+    publishedAt: '2026-02-02',
+    tags: ['micro:bit', 'dejepis', 'medzipredmetové'],
     readTimeMinutes: 4,
   },
 ]

@@ -25,13 +25,13 @@ export default function DashboardPage() {
   return (
     <div className="space-y-6">
       {/* Hero section */}
-      <Card className="bg-gradient-to-r from-primary to-primary-dark !border-none text-white">
+      <Card className="bg-gradient-to-r from-[#00a651] to-[#008c44] !border-none text-white">
         <div className="flex flex-col items-center gap-6 sm:flex-row">
           <QuestProgressRing percentage={overallProgress.percentage} />
           <div className="flex-1 text-center sm:text-left">
             <h1 className="text-2xl font-bold">Ahoj, {user.firstName}!</h1>
             <p className="mt-1 text-blue-100">
-              Školský rok 2025/2026 — {overallProgress.completed} z {overallProgress.total} mini-questov splnených
+              Program ENTER 2025/2026 — {overallProgress.completed} z {overallProgress.total} mini-questov splnených
             </p>
             <div className="mt-4 flex flex-wrap gap-3 justify-center sm:justify-start">
               <Link to="/questy" className="inline-flex items-center gap-1 rounded-lg bg-white/20 px-4 py-2 text-sm font-medium hover:bg-white/30">

@@ -17,7 +17,7 @@ export default function ResearchFormPage() {
 
   return (
     <div>
-      <PageHeader title="Výskum" description="Vyplňte výskumné dotazníky a pomôžte nám zlepšovať vzdelávanie na Slovensku." />
+      <PageHeader title="Prieskumy" description="Vyplňte dotazníky a pomôžte nám zlepšovať program ENTER." />
 
       {!activeForm ? (
         <div className="space-y-3">

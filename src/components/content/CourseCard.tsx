@@ -16,9 +16,15 @@ export default function CourseCard({ course }: { course: Course }) {
     <Link to={`/kurzy/${course.id}`}>
       <Card hover className="relative overflow-hidden">
         {isLocked && <ContentLockOverlay />}
-        <div className="mb-3 flex h-32 items-center justify-center rounded-lg bg-gradient-to-br from-primary/10 to-primary/5">
-          <BookOpen size={40} className="text-primary/40" />
-        </div>
+        {course.coverImageUrl ? (
+          <div className="mb-3 h-32 overflow-hidden rounded-lg bg-gradient-to-br from-primary/10 to-primary/5">
+            <img src={course.coverImageUrl} alt={course.title} className="h-full w-full object-cover" />
+          </div>
+        ) : (
+          <div className="mb-3 flex h-32 items-center justify-center rounded-lg bg-gradient-to-br from-primary/10 to-primary/5">
+            <BookOpen size={40} className="text-primary/40" />
+          </div>
+        )}
         <div className="flex items-start justify-between gap-2">
           <h3 className="font-semibold text-text line-clamp-2">{course.title}</h3>
           {course.importance === 'featured' && <Star size={16} className="shrink-0 fill-accent text-accent" />}

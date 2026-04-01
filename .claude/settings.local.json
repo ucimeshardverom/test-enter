@@ -6,7 +6,10 @@
       "Bash(docker compose:*)",
       "Bash(docker exec:*)",
       "Bash(curl -s http://localhost:5173/src/main.tsx)",
-      "Bash(curl -s \"http://localhost:5173/src/router.tsx\")"
+      "Bash(curl -s \"http://localhost:5173/src/router.tsx\")",
+      "Bash(curl -sL --max-time 30 -H \"User-Agent: Mozilla/5.0\" \"https://erudo.sk/stem/microbit/\")",
+      "Bash(curl -sL --max-time 30 -H \"User-Agent: Mozilla/5.0\" \"https://erudo.sk/clanky/\")",
+      "Bash(curl -sL --max-time 30 -H \"User-Agent: Mozilla/5.0\" \"https://enter.study\")"
     ]
   }
 }
