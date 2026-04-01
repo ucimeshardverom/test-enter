@@ -1,0 +1,40 @@
+import type { Contest } from '../types'
+
+export const mockContests: Contest[] = [
+  {
+    id: 'ct1',
+    title: 'Digitálny projekt roka 2026',
+    description: 'Súťaž o najlepší digitálny projekt vytvorený žiakmi pod vedením učiteľa. Projekty môžu byť aplikácie, hry, webové stránky alebo hardvérové riešenia.',
+    deadline: '2026-04-30',
+    rules: 'Projekt musí byť vytvorený žiakmi ZŠ alebo SŠ pod vedením učiteľa. Jeden učiteľ môže prihlásiť max. 3 projekty. Projekty musia byť originálne a dokumentované.',
+    prizes: ['1. miesto: 500 € + tablet', '2. miesto: 300 € + micro:bit sada', '3. miesto: 200 € + knihy'],
+    status: 'open',
+    accessTier: 'school_only',
+    programYearIds: ['py1'],
+    participantCount: 34,
+  },
+  {
+    id: 'ct2',
+    title: 'Scratch Challenge',
+    description: 'Vytvorte interaktívny príbeh alebo hru v Scratchi na tému "Bezpečný internet". Súťaž pre žiakov 3.–6. ročníka.',
+    deadline: '2026-03-15',
+    rules: 'Projekt musí byť vytvorený v Scratchi. Téma: Bezpečný internet. Maximálne 3 žiaci na tím. Projekt musí obsahovať aspoň 3 scény.',
+    prizes: ['1. miesto: Scratch starter kit', '2. miesto: Programátorský batoh', '3. miesto: Knižné poukážky'],
+    status: 'judging',
+    accessTier: 'all',
+    programYearIds: ['py1'],
+    participantCount: 67,
+  },
+  {
+    id: 'ct3',
+    title: 'Hackathon: Aplikácie pre školu',
+    description: 'Dvojdňový online hackathon, kde tímy žiakov vytvoria prototyp aplikácie riešiacej reálny problém na ich škole.',
+    deadline: '2026-05-20',
+    rules: 'Tímy 2-4 žiakov. Učiteľ je mentor tímu. Využitie ľubovoľnej technológie. Prezentácia pred porotou online.',
+    prizes: ['1. miesto: 1000 € pre školu + notebooky', '2. miesto: 500 € pre školu', '3. miesto: 300 € pre školu'],
+    status: 'open',
+    accessTier: 'school_only',
+    programYearIds: ['py1'],
+    participantCount: 12,
+  },
+]

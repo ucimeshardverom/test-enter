@@ -1,0 +1,43 @@
+import type { School } from '../types'
+
+export const mockSchools: School[] = [
+  {
+    id: 's1',
+    name: 'ZŠ Karola Rapoša, Brezno',
+    address: 'Školská 3, 977 01 Brezno',
+    city: 'Brezno',
+    principalName: 'Mgr. Eva Štefanková',
+    principalEmail: 'riaditelka@zsbrezno.sk',
+    coordinatorId: 'u3',
+    status: 'approved',
+    teachers: ['u2', 'u3'],
+    programYearIds: ['py1'],
+    registeredAt: '2025-09-05',
+  },
+  {
+    id: 's2',
+    name: 'ZŠ s MŠ Turčianske Teplice',
+    address: 'SNP 96, 039 01 Turčianske Teplice',
+    city: 'Turčianske Teplice',
+    principalName: 'PaedDr. Martin Gálik',
+    principalEmail: 'riaditel@zsturcteplice.sk',
+    coordinatorId: 'u4',
+    status: 'approved',
+    teachers: ['u4', 'u5', 'u6'],
+    programYearIds: ['py1'],
+    registeredAt: '2025-09-10',
+  },
+  {
+    id: 's3',
+    name: 'Gymnázium Jána Hollého, Trnava',
+    address: 'Hollého 9, 917 01 Trnava',
+    city: 'Trnava',
+    principalName: 'RNDr. Lucia Berešová',
+    principalEmail: 'riaditelka@gymtrnava.sk',
+    coordinatorId: 'u7',
+    status: 'pending',
+    teachers: ['u7'],
+    programYearIds: ['py1'],
+    registeredAt: '2026-01-20',
+  },
+]
