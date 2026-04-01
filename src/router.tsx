@@ -1,4 +1,4 @@
-import { createBrowserRouter, Navigate } from 'react-router'
+import { createHashRouter, Navigate } from 'react-router'
 import PublicLayout from './layouts/PublicLayout'
 import AppLayout from './layouts/AppLayout'
 
@@ -29,7 +29,7 @@ import MySchoolPage from './pages/school/MySchoolPage'
 import SchoolRegistrationPage from './pages/school/SchoolRegistrationPage'
 import ProfilePage from './pages/profile/ProfilePage'
 
-export const router = createBrowserRouter([
+export const router = createHashRouter([
   {
     element: <PublicLayout />,
     children: [
