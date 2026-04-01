@@ -48,28 +48,6 @@ export default function DashboardPage() {
       {/* Upgrade prompt for independent teachers */}
       {isIndependent && <UpgradePrompt />}
 
-      {/* Quest progress */}
-      <div>
-        <div className="mb-4 flex items-center justify-between">
-          <h2 className="text-lg font-bold text-text">Moje questy</h2>
-          <Link to="/questy" className="text-sm font-medium text-primary hover:underline">Zobraziť všetky</Link>
-        </div>
-        <div className="grid gap-4 md:grid-cols-3">
-          {bigQuests.map(q => (
-            <QuestCard key={q.id} quest={q} />
-          ))}
-        </div>
-      </div>
-
-      {/* Badges */}
-      <Card>
-        <div className="mb-4 flex items-center justify-between">
-          <h3 className="font-semibold text-text">Moje odznaky</h3>
-          <Link to="/profil" className="text-sm font-medium text-primary hover:underline">Všetky odznaky</Link>
-        </div>
-        <BadgeGrid badges={mockBadges} userBadges={user.badges} />
-      </Card>
-
       {/* Upcoming webinars */}
       {upcomingWebinars.length > 0 && (
         <div>
@@ -97,6 +75,28 @@ export default function DashboardPage() {
           ))}
         </ContentGrid>
       </div>
+
+      {/* Quest progress */}
+      <div>
+        <div className="mb-4 flex items-center justify-between">
+          <h2 className="text-lg font-bold text-text">Moje questy</h2>
+          <Link to="/questy" className="text-sm font-medium text-primary hover:underline">Zobraziť všetky</Link>
+        </div>
+        <div className="grid gap-4 md:grid-cols-3">
+          {bigQuests.map(q => (
+            <QuestCard key={q.id} quest={q} />
+          ))}
+        </div>
+      </div>
+
+      {/* Badges */}
+      <Card>
+        <div className="mb-4 flex items-center justify-between">
+          <h3 className="font-semibold text-text">Moje odznaky</h3>
+          <Link to="/profil" className="text-sm font-medium text-primary hover:underline">Všetky odznaky</Link>
+        </div>
+        <BadgeGrid badges={mockBadges} userBadges={user.badges} />
+      </Card>
 
       {/* Quick actions */}
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
